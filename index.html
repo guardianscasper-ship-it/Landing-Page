@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foody - Healthy Food Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">🍔</div>
+                <span>Foody</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn">🔍</button>
+                <button class="icon-btn cart-btn">🛒</button>
+                <button class="login-btn">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="main-home">
+        <div class="main-container">
+            
+            <div class="hero-area">
+                <div class="hero-text">
+                    <h1 class="hero-headline">Healthy <span class="highlight-red">Eating</span> is an <span class="highlight-orange">Important</span> Part of Lifestyle</h1>
+                    <p class="hero-subtext">We prepare delicious healthy food for you. Eat fresh, stay healthy.</p>
+                    
+                    <div class="hero-buttons">
+                        <button class="cta-button">Explore Now</button>
+                        <button class="play-button">
+                            <span class="play-icon">▶</span>
+                            <span>Play Video</span>
+                        </button>
+                    </div>
+                    
+                    <div class="stats-row">
+                        <div class="stat">
+                            <b>15k+</b>
+                            <span>Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <b>4.9</b>
+                            <span>Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+
+                    <div class="composition-wrapper">
+                        <div class="glass-card">
+                            <div class="card-row">
+                                <div class="icon-box">🚚</div>
+                                <div class="text-box">
+                                    <h4>Fast Delivery</h4>
+                                    <p>30 Mins Delivery</p>
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="card-row">
+                                <div class="icon-box">🛍️</div>
+                                <div class="text-box">
+                                    <h4>Pick Up</h4>
+                                    <p>Pickup Available</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Healthy Salad Bowl" class="main-salad-img">
+
+                        <div class="discount-badge">
+                            <span class="percent">20%</span>
+                            <span class="off">Off</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-area" id="menu">
+                <div class="section-header">
+                    <h2>Popular Dishes</h2>
+                    <p>Our most ordered healthy meals</p>
+                </div>
+
+                <div class="menu-wrapper">
+                    <button class="nav-arrow prev-btn" onclick="scrollMenu(-1)">❮</button>
+
+                    <div class="menu-container-card">
+                        <div class="menu-track" id="menuTrack">
+                            
+                            <div class="menu-card card-pink">
+                                <div class="card-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300&q=80" alt="Salad">
+                                </div>
+                                <div class="card-content">
+                                    <h3>Berries Salad</h3>
+                                    <div class="info-row"><span class="price">$5.00</span><div class="heart-icon">❤</div></div>
+                                    <div class="action-row"><button class="order-btn">Order Now ❯</button><span class="rating">★ 5.0</span></div>
+                                </div>
+                            </div>
+
+                            <div class="menu-card card-orange">
+                                <div class="card-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=300&q=80" alt="Salad">
+                                </div>
+                                <div class="card-content">
+                                    <h3>Healthy Salad</h3>
+                                    <div class="info-row"><span class="price">$3.00</span><div class="heart-icon">❤</div></div>
+                                    <div class="action-row"><button class="order-btn">Order Now ❯</button><span class="rating">★ 5.0</span></div>
+                                </div>
+                            </div>
+
+                            <div class="menu-card card-green">
+                                <div class="card-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?w=300&q=80" alt="Salad">
+                                </div>
+                                <div class="card-content">
+                                    <h3>Green Salad</h3>
+                                    <div class="info-row"><span class="price">$4.00</span><div class="heart-icon">❤</div></div>
+                                    <div class="action-row"><button class="order-btn">Order Now ❯</button><span class="rating">★ 5.0</span></div>
+                                </div>
+                            </div>
+
+                            <div class="menu-card card-purple">
+                                <div class="card-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&q=80" alt="Salad">
+                                </div>
+                                <div class="card-content">
+                                    <h3>Tuna Salad</h3>
+                                    <div class="info-row"><span class="price">$5.00</span><div class="heart-icon">❤</div></div>
+                                    <div class="action-row"><button class="order-btn">Order Now ❯</button><span class="rating">★ 5.0</span></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="nav-arrow next-btn" onclick="scrollMenu(1)">❯</button>
+                </div>
+            </div>
+
+            <!-- OFFERS SECTION -->
+            <div class="offers-area" id="offers">
+                <div class="section-header">
+                    <h2>Special <span style="color: #FF6B4A;">Offers</span></h2>
+                    <p>Limited time deals on your favorite meals</p>
+                </div>
+
+                <div class="offers-grid">
+                    <div class="offer-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Berries Salad" class="offer-image">
+                            <span class="offer-badge">-30%</span>
+                        </div>
+                        <div class="offer-content">
+                            <h3>Berries Salad Bundle</h3>
+                            <p class="offer-description">Fresh berries with organic greens</p>
+                            <div class="offer-details">
+                                <span class="original-price">$7.00</span>
+                                <span class="discounted-price">$4.90</span>
+                            </div>
+                            <button class="offer-cta">Get Offer ❯</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80" alt="Healthy Combo" class="offer-image">
+                            <span class="offer-badge">-25%</span>
+                        </div>
+                        <div class="offer-content">
+                            <h3>Healthy Combo Pack</h3>
+                            <p class="offer-description">Salad + Protein + Juice + Dessert</p>
+                            <div class="offer-details">
+                                <span class="original-price">$12.00</span>
+                                <span class="discounted-price">$8.99</span>
+                            </div>
+                            <button class="offer-cta">Get Offer ❯</button>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div style="position: relative;">
+                            <img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?w=400&q=80" alt="Green Salad" class="offer-image">
+                            <span class="offer-badge">-20%</span>
+                        </div>
+                        <div class="offer-content">
+                            <h3>Green Power Salad</h3>
+                            <p class="offer-description">Spinach, kale, avocado & seeds</p>
+                            <div class="offer-details">
+                                <span class="original-price">$6.50</span>
+                                <span class="discounted-price">$5.20</span>
+                            </div>
+                            <button class="offer-cta">Get Offer ❯</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SERVICES SECTION -->
+            <div class="services-area" id="services">
+                <div class="section-header">
+                    <h2>Our <span style="color: #FF6B4A;">Services</span></h2>
+                    <p>Quality and convenience in every delivery</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🚚</div>
+                        <h3>Fast Delivery</h3>
+                        <p class="service-description">Get meals delivered in 30 minutes or less</p>
+                        <ul class="service-features">
+                            <li>30-minute guarantee</li>
+                            <li>Real-time tracking</li>
+                            <li>Free for orders $15+</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🏪</div>
+                        <h3>Pickup Service</h3>
+                        <p class="service-description">Order online & pickup in 15 minutes</p>
+                        <ul class="service-features">
+                            <li>Quick ordering</li>
+                            <li>Multiple locations</li>
+                            <li>Save on delivery</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">📋</div>
+                        <h3>Meal Plans</h3>
+                        <p class="service-description">Personalized weekly meal planning</p>
+                        <ul class="service-features">
+                            <li>Custom nutrition</li>
+                            <li>Expert guidance</li>
+                            <li>20% discount</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🍽️</div>
+                        <h3>Catering</h3>
+                        <p class="service-description">Professional catering for events</p>
+                        <ul class="service-features">
+                            <li>Custom menus</li>
+                            <li>Professional setup</li>
+                            <li>Bulk discounts</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🎁</div>
+                        <h3>Subscriptions</h3>
+                        <p class="service-description">Monthly plans with exclusive benefits</p>
+                        <ul class="service-features">
+                            <li>Up to 25% savings</li>
+                            <li>Priority delivery</li>
+                            <li>Exclusive deals</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">👨‍⚕️</div>
+                        <h3>Nutrition</h3>
+                        <p class="service-description">Expert nutrition consulting</p>
+                        <ul class="service-features">
+                            <li>1-on-1 consultation</li>
+                            <li>Diet planning</li>
+                            <li>Free for members</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
